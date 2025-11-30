@@ -1,0 +1,3 @@
+# Placeholder font file
+# In production, this should be replaced with actual Bengali font files
+# Download from: https://www.google.com/fonts/noto/specimen/Noto+Sans+Bengali
